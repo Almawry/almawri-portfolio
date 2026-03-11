@@ -74,12 +74,10 @@ Detailed instructions can be found in the [SETUP_GUIDE.md](./SETUP_GUIDE.md).
 
 ## 📬 Contact | تواصل معي
 
-- **Developer**: Mohammed Abbas Almawri
-- **Email**: `mohammed@example.com` (Update with real email)
-- **LinkedIn**: [Your Profile Link]
-- **WhatsApp**: [Your Phone Number]
+للتواصل معي وكذالك تجربه الموقع يمكنك دخوله من هنا 
+(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((almawri.netlify.app ))))))))))))))))))))))))))))))
 
----
+
 
 > "I don't just write code — I design systems."
 > "أنا لا أكتب الكود فقط — بل أصمم أنظمة."
